@@ -2,8 +2,8 @@ Welcome to the Django wiki!
 
 Install Django:
 
->  To install the Django you should have Python installed
->  python version should be more than 3.6 and the pip version should be more than 19.0
+-  To install the Django you should have Python installed
+-  python version should be more than 3.6 and the pip version should be more than 19.0
 >  Now run the below commands to install Django
 >  If we install Django directly then it will be available for the entire machine but what if you want to have different configurations for 
    Django for different projects
