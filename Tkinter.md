@@ -61,7 +61,46 @@ Syntax = widget.pack()
 from tkinter import *
 root = tk()
 
-root
+#order is width x height
+root.geometry("644x434")    #it decides the height and width of the GUI, we can min or max it any level
 
+#order is width,height
+root.minsize(200,100)
+root.maxsize(800, 720)    #these will lock the window with min and max size
+
+#Assign a label
+
+lable = Label(text="Hello, I am Chirag")  #to create lable we need to use this
+lable.pack()                              #to show the label on GUI we need to use the pack method
 
 root.mainloop()
+
+
+***
+## Image wiith Tkinter
+from tkinter import *
+root = tk()
+
+#order is width x height
+root.geometry("644x434")
+
+img = PhotoImage(file='1.png')   #use photoimage mathod to take image
+
+lab = Label(image=photo)
+lab.pack()
+
+root.mainloop()
+
+
+***
+## Label and Pack in Tkinter
+
+- Important Label Option
+
+text      = adding text
+bd        = background
+fg        = foreground
+fonts     = set the fonts
+padx      = x padding
+pady      = y padding
+relief    = border styling - - SUNKEN, RAISED, GROOVE, RIDGE
