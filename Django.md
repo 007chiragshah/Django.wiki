@@ -8,7 +8,8 @@ Welcome to the Django wiki!
 -  If we install Django directly then it will be available for the entire machine but what if you want to have different configurations for 
    Django for different projects
 -  for that, we need to install the virtual environment by the below command
-  //
+  
+  // Commands
    1. pip install virtualenvwrapper-win    #to install virtual environment
    2. python -m venv myworld               #to create the virtual environment and in that Test is the name of the virtual environment it 
                                             will be anything you want
