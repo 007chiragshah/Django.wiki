@@ -67,7 +67,7 @@ Welcome to the Django wiki!
   1. from django.http import HttpResponse
   2. from django.shortcuts import render
 
-  # Create your views here.
+ //Create your views here.
 
      def home(request):                     #here we are getting the in-request form so we need to send data in response form as below
         return HttpResponse("Hello World!");
