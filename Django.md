@@ -9,7 +9,7 @@ Welcome to the Django wiki!
    Django for different projects
 -  for that, we need to install the virtual environment by the below command
   
-  //here
+   def hello:
    1. pip install virtualenvwrapper-win    #to install virtual environment
    2. python -m venv myworld               #to create the virtual environment and in that Test is the name of the virtual environment it 
                                             will be anything you want
@@ -68,7 +68,7 @@ Welcome to the Django wiki!
   1. from django.http import HttpResponse
   2. from django.shortcuts import render
 
- //here.
+ //Create your views here
 
      def home(request):                     #here we are getting the in-request form so we need to send data in response form as below
         return HttpResponse("Hello World!");
